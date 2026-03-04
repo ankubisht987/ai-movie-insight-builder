@@ -57,6 +57,26 @@ export default function Home() {
     <div className="container">
       <h1>AI Movie Insight Builder</h1>
 
+<div style={{ textAlign: "left", maxWidth: "700px", margin: "10px auto" }}>
+  <p><strong>Example IMDb IDs:</strong></p>
+  <ul>
+    <li>tt0133093 — The Matrix</li>
+    <li>tt1375666 — Inception</li>
+    <li>tt0816692 — Interstellar</li>
+    <li>
+      Find more IMDb IDs here:{" "}
+      <a
+        href="https://www.imdb.com/chart/top/"
+        target="_blank"
+        rel="noopener noreferrer"
+        style={{ color: "#38bdf8" }}
+      >
+        IMDb Top Movies
+      </a>
+    </li>
+  </ul>
+</div>
+
       <div className="input-group">
         <input
           type="text"
