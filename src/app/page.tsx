@@ -60,8 +60,8 @@ export default function Home() {
 <div style={{ textAlign: "left", maxWidth: "700px", margin: "10px auto" }}>
   <p><strong>Example IMDb IDs:</strong></p>
   <ul>
-    <li>tt0133093 — The Matrix</li>
-    <li>tt1375666 — Inception</li>
+    <li>tt0986264 — Taare Zameen Par</li>
+    <li>tt0117437 — Raja Hindustani</li>
     <li>tt0816692 — Interstellar</li>
     <li>
       Find more IMDb IDs here:{" "}
